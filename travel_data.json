@@ -1,0 +1,34 @@
+{
+    "customers": [
+        {
+            "customer_id": 500,
+            "name": "THEJUS",
+            "contact": "7899326767"
+        }
+    ],
+    "bookings": [
+        {
+            "booking_id": 567,
+            "customer_id": 500,
+            "package_id": 21,
+            "travellers": 5,
+            "total_cost": 9500.0,
+            "paid_amount": 0,
+            "payment_status": "Cancelled",
+            "booking_date": "2026-12-23",
+            "status": "Cancelled"
+        },
+        {
+            "booking_id": 345,
+            "customer_id": 500,
+            "package_id": 21,
+            "travellers": 4,
+            "total_cost": 7600.0,
+            "paid_amount": 0,
+            "payment_status": "Pending",
+            "booking_date": "2026-12-23",
+            "status": "Confirmed"
+        }
+    ],
+    "payments": []
+}

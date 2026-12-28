@@ -1,0 +1,7 @@
+id,destination,duration,price,available_seats
+1,Paris,5 days,1200.0,10
+2,New York,7 days,1500.0,5
+3,Tokyo,10 days,2000.0,2
+4,Sydney,8 days,1800.0,8
+5,Rome,6 days,1300.0,12
+21,paris,7,1900.0,6
